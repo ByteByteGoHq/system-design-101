@@ -11,7 +11,7 @@ tags:
   - "JWT"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0333-what-s-the_difference-between-session-based-authentication-and-jwts.png)
+![](https://assets.bytebytego.com/diagrams/0333-what-s-the-difference-between-session-based-authentication-and-jwts.png)
 
 Here’s a simple breakdown for both approaches:
 

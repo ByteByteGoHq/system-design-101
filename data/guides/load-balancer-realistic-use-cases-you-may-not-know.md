@@ -1,7 +1,7 @@
 ---
 title: 'Load Balancer Realistic Use Cases'
 description: 'Explore load balancer use cases for efficient network traffic management.'
-image: 'https://assets.bytebytego.com/diagrams/0232-http-status-code-shouldnt-exist.png'
+image: 'https://assets.bytebytego.com/diagrams/0262-load-balancer-realistic-use-cases-you-may-not-know.png'
 createdAt: '2024-01-26'
 draft: false
 categories:
@@ -13,7 +13,7 @@ tags:
 
 Load balancers are inherently dynamic and adaptable, designed to efficiently address multiple purposes and use cases in network traffic and server workload management.
 
-![](https://assets.bytebytego.com/diagrams/0232-http-status-code-shouldnt-exist.png)
+![](https://assets.bytebytego.com/diagrams/0262-load-balancer-realistic-use-cases-you-may-not-know.png)
 
 Let's explore some of the use cases:
 
